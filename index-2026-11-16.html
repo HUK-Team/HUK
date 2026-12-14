@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hausunterrichtskalender — Übersicht</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500,600&family=Source+Sans+3:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --blue-deep: #1B2A4A;
+    --blue-mid: #2D4373;
+    --blue-grey: #7C8FA8;
+    --gold: #F4A93C;
+    --terracotta: #D9622B;
+    --cream: #FFF8EC;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Source Sans 3', sans-serif;
+    background: var(--cream);
+    color: var(--blue-deep);
+  }
+  .sky {
+    height: 22vh;
+    min-height: 160px;
+    background: linear-gradient(180deg, var(--blue-deep) 0%, var(--blue-mid) 45%, var(--gold) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 1rem;
+  }
+  h1 {
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    font-size: clamp(1.5rem, 6vw, 2.2rem);
+    color: var(--cream);
+  }
+  .subtitle {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    color: var(--cream);
+    opacity: 0.85;
+    margin-top: 0.4rem;
+  }
+  main {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 1.5rem 1.25rem 4rem;
+  }
+  .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    background: #fff;
+    border-radius: 12px;
+    padding: 0.9rem 1.1rem;
+    margin-bottom: 0.6rem;
+    text-decoration: none;
+    color: var(--blue-deep);
+    box-shadow: 0 3px 12px -6px rgba(27, 42, 74, 0.12);
+  }
+  .row:hover { background: #FFF3E0; }
+  .row-date {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.78rem;
+    color: var(--terracotta);
+    flex-shrink: 0;
+  }
+  .row-title {
+    font-size: 0.92rem;
+    text-align: right;
+    color: #2A2A2A;
+  }
+
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    background: var(--blue-deep);
+    padding: 0.4rem 0.9rem;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.78rem;
+    border-bottom: 1px solid rgba(255, 248, 236, 0.18);
+  }
+  .topbar a {
+    color: var(--cream);
+    text-decoration: none;
+    padding: 0.6rem 0.85rem;
+    border: 1px solid rgba(255, 248, 236, 0.4);
+    border-radius: 8px;
+    line-height: 1.2;
+  }
+  .topbar a.primary { background: var(--gold); border-color: var(--gold); color: var(--blue-deep); font-weight: 500; }
+  .topbar a:hover { background: rgba(255, 248, 236, 0.14); }
+  .topbar a.primary:hover { background: #fff; }
+  .devotion-text strong { font-weight: 600; color: var(--blue-deep); }
+  .refs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1.2rem;
+    padding-top: 1rem;
+    border-top: 1px solid #E3DDD0;
+  }
+  .ref-chip {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.78rem;
+    padding: 0.5rem 0.85rem;
+    border-radius: 999px;
+    border: 1px solid var(--blue-grey);
+    color: var(--blue-deep);
+    background: var(--cream);
+    text-decoration: none;
+    line-height: 1.2;
+  }
+  a.ref-chip { border-color: var(--terracotta); }
+  a.ref-chip:hover { background: #fff; }
+</style>
+</head>
+<body>
+<div class="topbar">
+  <a class="primary" href="jahresthema/index.html">Lehrthema 2026/27 →</a>
+  <a href="jahresthema/Jahresflyer.pdf">PDF</a>
+</div>
+<div class="sky">
+  <div>
+    <h1>Gott, der Heilige Geist</h1>
+    <div class="subtitle">HAUSUNTERRICHTSKALENDER · NOVEMBER – DEZEMBER 2026</div>
+  </div>
+</div>
+<main>
+  <a class="row" href="tag-2026-11-16.html">
+    <span class="row-date">Mo 16. November 2026</span>
+    <span class="row-title">Frage 19, Teil 2: Was offenbaren die Heiligen Schriften über Jesus Christus, den eingeborenen Sohn Gottes?</span>
+  </a>
+  <a class="row" href="tag-2026-11-17.html">
+    <span class="row-date">Di 17. November 2026</span>
+    <span class="row-title">Andacht</span>
+  </a>
+  <a class="row" href="tag-2026-11-18.html">
+    <span class="row-date">Mi 18. November 2026</span>
+    <span class="row-title">Der eingeborene Sohn Gottes wird in der Heiligen Schrift als die Offenbarung im Fleisch beschrieben.</span>
+  </a>
+  <a class="row" href="tag-2026-11-19.html">
+    <span class="row-date">Do 19. November 2026</span>
+    <span class="row-title">Andacht</span>
+  </a>
+  <a class="row" href="tag-2026-11-20.html">
+    <span class="row-date">Fr 20. November 2026</span>
+    <span class="row-title">Frage 20: Was sagt die Heilige Schrift über Jesus Christus als den Herrn? Jesus</span>
+  </a>
+  <a class="row" href="tag-2026-11-21.html">
+    <span class="row-date">Sa 21. November 2026</span>
+    <span class="row-title">Andacht</span>
+  </a>
+  <a class="row" href="tag-2026-11-22.html">
+    <span class="row-date">So 22. November 2026</span>
+    <span class="row-title">4. Sonntag</span>
+  </a>
+  <a class="row" href="tag-2026-11-23.html">
+    <span class="row-date">Mo 23. November 2026</span>
+    <span class="row-title">Andacht</span>
+  </a>
+  <a class="row" href="tag-2026-11-24.html">
+    <span class="row-date">Di 24. November 2026</span>
+    <span class="row-title">Andacht</span>
+  </a>
+  <a class="row" href="tag-2026-11-25.html">
+    <span class="row-date">Mi 25. November 2026</span>
+    <span class="row-title">Andacht</span>
+  </a>
+  <a class="row" href="tag-2026-11-26.html">
+    <span class="row-date">Do 26. November 2026</span>
+    <span class="row-title">Der Gemeinde Gottes zu Korinth, den Geheiligten in Christo Jesu…</span>
+  </a>
+  <a class="row" href="tag-2026-11-27.html">
+    <span class="row-date">Fr 27. November 2026</span>
+    <span class="row-title">Gnade sei mit euch und Friede von Gott, unserem Vater, und vom Herrn Jesus Christus…</span>
+  </a>
+  <a class="row" href="tag-2026-11-28.html">
+    <span class="row-date">Sa 28. November 2026</span>
+    <span class="row-title">Da wir in Jesus Christus vollkommen sind, nehmen wir durch das Wirken des Heiligen Geistes sein Ebenbild und seine Identität an und entfernen alles, was mit ihm konkurriert.</span>
+  </a>
+  <a class="row" href="tag-2026-11-29.html">
+    <span class="row-date">So 29. November 2026</span>
+    <span class="row-title">5. Sonntag</span>
+  </a>
+  <a class="row" href="tag-2026-11-30.html">
+    <span class="row-date">Mo 30. November 2026</span>
+    <span class="row-title">Andacht</span>
+  </a>
+  <a class="row" href="tag-2026-12-01.html">
+    <span class="row-date">Di 1. Dezember 2026</span>
+    <span class="row-title">Andacht</span>
+  </a>
+  <a class="row" href="tag-2026-12-02.html">
+    <span class="row-date">Mi 2. Dezember 2026</span>
+    <span class="row-title">Durch unsere Einheit als demütige Diener im Leib Christi werden wir – als Heilige leben, berufen durch den Willen Gottes, geheiligt, vereint und versorgt, um durch die Gnade und den Frieden Gottes in Jesus Christus gesegnet zu sein.</span>
+  </a>
+  <a class="row" href="tag-2026-12-03.html">
+    <span class="row-date">Do 3. Dezember 2026</span>
+    <span class="row-title">Andacht</span>
+  </a>
+  <a class="row" href="tag-2026-12-04.html">
+    <span class="row-date">Fr 4. Dezember 2026</span>
+    <span class="row-title">Danksagung und Segnung der Ernte.</span>
+  </a>
+  <a class="row" href="tag-2026-12-05.html">
+    <span class="row-date">Sa 5. Dezember 2026</span>
+    <span class="row-title">Erntedank und Segnung der Ernte.</span>
+  </a>
+  <a class="row" href="tag-2026-12-06.html">
+    <span class="row-date">So 6. Dezember 2026</span>
+    <span class="row-title">1. Sonntag</span>
+  </a>
+  <a class="row" href="tag-2026-12-07.html">
+    <span class="row-date">Mo 7. Dezember 2026</span>
+    <span class="row-title">Erntedank und Segnung der Ernte.</span>
+  </a>
+  <a class="row" href="tag-2026-12-08.html">
+    <span class="row-date">Di 8. Dezember 2026</span>
+    <span class="row-title">Andacht</span>
+  </a>
+  <a class="row" href="tag-2026-12-09.html">
+    <span class="row-date">Mi 9. Dezember 2026</span>
+    <span class="row-title">Andacht</span>
+  </a>
+  <a class="row" href="tag-2026-12-10.html">
+    <span class="row-date">Do 10. Dezember 2026</span>
+    <span class="row-title">Andacht</span>
+  </a>
+  <a class="row" href="tag-2026-12-11.html">
+    <span class="row-date">Fr 11. Dezember 2026</span>
+    <span class="row-title">Andacht</span>
+  </a>
+  <a class="row" href="tag-2026-12-12.html">
+    <span class="row-date">Sa 12. Dezember 2026</span>
+    <span class="row-title">Andacht</span>
+  </a>
+  <a class="row" href="tag-2026-12-13.html">
+    <span class="row-date">So 13. Dezember 2026</span>
+    <span class="row-title">2. Sonntag</span>
+  </a>
+  <a class="row" href="tag-2026-12-14.html">
+    <span class="row-date">Mo 14. Dezember 2026</span>
+    <span class="row-title">Andacht</span>
+  </a>
+  <a class="row" href="tag-2026-12-15.html">
+    <span class="row-date">Di 15. Dezember 2026</span>
+    <span class="row-title">Andacht</span>
+  </a>
+  <a class="row" href="tag-2026-12-16.html">
+    <span class="row-date">Mi 16. Dezember 2026</span>
+    <span class="row-title">Andacht</span>
+  </a>
+  <a class="row" href="tag-2026-12-17.html">
+    <span class="row-date">Do 17. Dezember 2026</span>
+    <span class="row-title">Weihnachten</span>
+  </a>
+  <a class="row" href="tag-2026-12-18.html">
+    <span class="row-date">Fr 18. Dezember 2026</span>
+    <span class="row-title">Andacht</span>
+  </a>
+  <a class="row" href="tag-2026-12-19.html">
+    <span class="row-date">Sa 19. Dezember 2026</span>
+    <span class="row-title">Andacht</span>
+  </a>
+  <a class="row" href="tag-2026-12-20.html">
+    <span class="row-date">So 20. Dezember 2026</span>
+    <span class="row-title">3. Sonntag</span>
+  </a>
+
+</main>
+</body>
+</html>
